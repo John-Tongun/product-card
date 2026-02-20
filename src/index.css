@@ -114,10 +114,6 @@ FOOTER
     transform: scale(1.05);
 }
 
-CRISTIAN CO9 6:04 PM
-/* =====================
-RESPONSIVE
-===================== */
 @media (max-width: 400px) {
     .product-footer {
         flex-direction: column;
